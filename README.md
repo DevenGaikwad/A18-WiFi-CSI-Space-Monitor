@@ -213,6 +213,8 @@ These analysis commands do not overwrite the demonstrated saved model. `train_la
 
 ## Source Provenance and Experimental Evidence
 
+[Academic project report (PDF)](docs/reports/wifi-csi-space-monitor-pbel-report.pdf). Public technical edition of the A18 PBEL report, including the recording-round split, held-out evaluation and recorded dashboard evidence.
+
 The firmware, Python modules, sdkconfig snapshots and trusted original model are copied unchanged from the verified source distribution. The dashboard was supplied as the current separately saved version because the older receiver ZIP predated it. The TX's 44-byte alternative `main.c` is retained but inactive; CMake selects `tx_main.c`.
 
 `SOURCE_MANIFEST.csv` records each published file's SHA-256, Git blob SHA, size and source provenance. Evaluation PNGs have one canonical location in `docs/assets/evaluation/`; metrics remain in `results/baseline/`. The source-only notebook retains the prepared source. Original screenshot and diagram pixels are preserved, including warnings.
